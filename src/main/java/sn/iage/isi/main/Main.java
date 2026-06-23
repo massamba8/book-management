@@ -1,7 +1,6 @@
 package sn.iage.isi.main;
 
 import sn.iage.isi.entities.Book;
-import sn.iage.isi.entities.Category;
 import sn.iage.isi.repositories.BookRepository;
 import sn.iage.isi.repositories.CategoryRepository;
 
